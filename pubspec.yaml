@@ -1,3 +1,4 @@
+
 name: blackhole
 description: An Open Source Music Player App.
 
@@ -14,7 +15,7 @@ dependencies:
   audio_service: ^0.18.10
   audiotagger: ^2.2.1
   cached_network_image: ^3.2.3
-  carousel_slider: ^4.2.1
+  carousel_slider: ^5.0.0
   connectivity_plus: ^4.0.1
   cupertino_icons: ^1.0.5
   dart_des: ^1.0.2
