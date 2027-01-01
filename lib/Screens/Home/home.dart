@@ -263,7 +263,8 @@ class _HomePageState extends State<HomePage> {
                   flexibleSpace: FlexibleSpaceBar(
                     title: RichText(
                       text: TextSpan(
-                        text: AppLocalizations.of(context)!.appTitle,:"Bvsong",
+                        text: AppLocalizations.of(context)?.appTitle ?? "Bvsong",
+                        
                         style: const TextStyle(
                           fontSize: 30.0,
                           fontWeight: FontWeight.w500,
