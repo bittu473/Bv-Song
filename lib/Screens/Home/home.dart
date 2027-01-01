@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU Lesser General Public License
  * along with BlackHole.  If not, see <http://www.gnu.org/licenses/>.
  * 
- * Copyright (c) 2021-2022, Ankit Sangwan
+ * Copyright (c) 2026-2027 Bittu Yadav
  */
 
 import 'dart:io';
@@ -187,7 +187,7 @@ class _HomePageState extends State<HomePage> {
           ) as String;
           if (autoBackPath == '') {
             ExtStorageProvider.getExtStorage(
-              dirName: 'BlackHole/Backups',
+              dirName: 'BittuMusic/Backups',
               writeAccess: true,
             ).then((value) {
               Hive.box('settings').put('autoBackPath', value);
@@ -196,7 +196,7 @@ class _HomePageState extends State<HomePage> {
                 checked,
                 boxNames,
                 path: value,
-                fileName: 'BlackHole_AutoBackup',
+                fileName: 'Bittusong_AutoBackup',
                 showDialog: false,
               );
             });
@@ -263,7 +263,7 @@ class _HomePageState extends State<HomePage> {
                   flexibleSpace: FlexibleSpaceBar(
                     title: RichText(
                       text: TextSpan(
-                        text: AppLocalizations.of(context)!.appTitle,
+                        text: AppLocalizations.of(context)!.appTitle,:"Bvsong",
                         style: const TextStyle(
                           fontSize: 30.0,
                           fontWeight: FontWeight.w500,
