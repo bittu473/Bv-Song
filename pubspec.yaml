@@ -1,7 +1,6 @@
-name: Bvsong
+name: blackhole
 description: An Open Source Music Player App.
 
-# Prevent accidental publishing to pub.dev.
 publish_to: "none"
 
 version: 1.15.8+39
@@ -13,11 +12,7 @@ environment:
 dependencies:
   app_links: ^3.4.3
   audio_service: ^0.18.10
-  audiotagger:
-    git:
-      url: https://github.com/Sangwan5688/Audiotagger
-      ref: 90f2db5
-  # bitsdojo_window: ^0.1.1+1 #For Desktops
+  audiotagger: ^2.2.1
   cached_network_image: ^3.2.3
   carousel_slider: ^4.2.1
   connectivity_plus: ^4.0.1
@@ -30,7 +25,6 @@ dependencies:
     sdk: flutter
   flutter_archive: ^5.0.0
   flutter_displaymode: ^0.6.0
-  # flutter_downloader: ^1.7.1
   flutter_localizations:
     sdk: flutter
   flutter_lyric: ^2.0.4+6
@@ -39,8 +33,6 @@ dependencies:
   hive_flutter: ^1.1.0
   html_unescape: ^2.0.0
   just_audio: ^0.9.34
-  # Discontinued, Use just_audio_windows instead.
-  # just_audio_libwinmedia: ^0.0.4 # For windows and linux.
   logging: ^1.2.0
   marquee: ^2.2.3
   material_design_icons_flutter: 5.0.5955-rc.1
@@ -66,12 +58,8 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-
-  # Enable generation of localized Strings from arb files.
   generate: true
-
   assets:
-    # Add assets to the application.
     - assets/
 
 msix_config:
